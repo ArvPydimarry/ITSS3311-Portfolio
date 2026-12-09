@@ -6,7 +6,7 @@ Three Python assignments demonstrating introductory programming, data processing
 
 ## Projects and resume bullets
 
-- [A3 — Guess the Secret Number](a3-secret-number/): Built a Python number-guessing game using a while loop, conditional comparisons, and an attempt counter, demonstrated by a three-guess run with both high and low feedback.
+- [A3 — Guess the Secret Number](a3-secret-number/): Built a Python number-guessing game using a while loop, conditional comparisons, and an attempt counter, demonstrated by a five-guess run with both high and low feedback.
 - [A4 — Student Grade Book Lookup](a4-grade-book/): Developed a dictionary-based Python grade-book lookup that calculates four score summaries and supports adding an unfamiliar name with a comma-separated list of scores.
 - [A7 — Hero Builder Part 3](a7-hero-builder/): Built a Python battle simulator with input validation, exception handling, and four built-in assertion test functions covering average damage and level progression.
 
