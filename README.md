@@ -1,6 +1,6 @@
 # ITSS 3311 Portfolio
 
-**Naga Sai Aravind Pydimarry**
+**Naga Pydimarry**
 
 Three Python assignments demonstrating introductory programming, data processing, and reliability.
 
@@ -11,14 +11,3 @@ Three Python assignments demonstrating introductory programming, data processing
 - [A7 — Hero Builder Part 3](a7-hero-builder/): Built a Python battle simulator with input validation, exception handling, and four built-in assertion test functions covering average damage and level progression.
 
 
-## Career Map reflection
-
-**PENDING:** The Career Map cards are unavailable. Read all 16 cards and write one sentence explaining which card surprised you most and why. No reading or discussion response is claimed.
-
-## Running the projects
-
-Each folder contains its original Python program (privacy edits only), instructions, and an image from an actual run. Python 3 is required; no third-party libraries are required.
-
-## Privacy
-
-No real grades or saved hero records are included. A4 uses synthetic replacement records.
