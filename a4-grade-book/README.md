@@ -31,6 +31,3 @@ Try Student A, or an unknown name and Y followed by 80,90,100. Entries are in me
 
 **PENDING:** The Career Map card and its discussion prompt were unavailable. After reading the card, add a 3–4 sentence response in your own words tied to its real-world parallel.
 
-## Privacy
-
-Original program logic was retained; sample records were replaced with synthetic data for privacy.
