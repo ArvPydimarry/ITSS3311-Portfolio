@@ -16,7 +16,6 @@ Try Student A, or an unknown name and Y followed by 80,90,100. Entries are in me
 
 ## Example run
 
-![Captured terminal run](run.png)
 
 Image rendered directly from the actual interactive terminal output; no output was invented.
 
