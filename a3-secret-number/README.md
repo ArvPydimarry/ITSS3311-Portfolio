@@ -16,7 +16,7 @@ Try 25, 75, then 50. Whole-number input is expected; non-integer input is not ha
 
 ## Example run
 
-![Captured terminal run](run.png)
+
 
 Image rendered directly from the actual interactive terminal output; no output was invented.
 
