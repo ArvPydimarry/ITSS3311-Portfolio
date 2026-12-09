@@ -19,7 +19,6 @@ Three Python assignments demonstrating introductory programming, data processing
 
 Each folder contains its original Python program (privacy edits only), instructions, and an image from an actual run. Python 3 is required; no third-party libraries are required.
 
-## Disclosure
+## Privacy
 
-AI helped prepare this portfolio, extract A4 code from Word, draft documentation, and capture actual runs. Original assignment AI/outside-code history must be verified by the student. No real grades or saved hero records are included. A4 uses synthetic replacement records.
-
+No real grades or saved hero records are included. A4 uses synthetic replacement records.
