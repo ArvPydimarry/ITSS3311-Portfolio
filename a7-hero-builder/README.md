@@ -16,7 +16,7 @@ Try level 0, then 5, then -1, then 3 rounds. No save file is needed. Random dama
 
 ## Example run
 
-![Captured terminal run](run.png)
+
 
 Image rendered directly from the actual interactive terminal output; no output was invented.
 
